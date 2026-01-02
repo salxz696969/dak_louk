@@ -5,8 +5,8 @@ import 'package:dak_louk/ui/screens/chat_room_screen_.dart';
 import 'package:dak_louk/ui/screens/live_stream_screen.dart';
 import 'package:dak_louk/ui/screens/profile_screen.dart';
 import 'package:dak_louk/ui/screens/cart_screen.dart';
-import 'package:dak_louk/ui/widgets/appbar.dart';
-import 'package:dak_louk/ui/widgets/navbar.dart';
+import 'package:dak_louk/ui/widgets/common/appbar.dart';
+import 'package:dak_louk/ui/widgets/common/navbar.dart';
 
 /// Simple tab scaffold for Home / Chat / Live / Settings.
 class BaseScaffold extends StatefulWidget {
