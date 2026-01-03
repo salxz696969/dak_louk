@@ -1,7 +1,7 @@
 import 'package:dak_louk/domain/models/models.dart';
-import 'package:dak_louk/domain/services/cart_service.dart';
-import 'package:dak_louk/ui/widgets/screens/user/cart/cart_item.dart';
-import 'package:dak_louk/ui/screens/checkout_screen.dart';
+import 'package:dak_louk/domain/services/user/cart_service.dart';
+import 'package:dak_louk/ui/widgets/user/cart/cart_item.dart';
+import 'package:dak_louk/ui/screens/user/checkout_screen.dart';
 import 'package:flutter/material.dart';
 
 class CartItemWrapper extends StatefulWidget {
