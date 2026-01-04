@@ -22,6 +22,8 @@ class OrderVM extends Cacheable {
 
   factory OrderVM.fromRaw(
     OrderModel raw, {
+    required String username,
+    required String userProfileImage,
     required String merchantName,
     required String merchantProfileImage,
     required List<OrderProductVM> products,
