@@ -1,7 +1,7 @@
 import 'package:dak_louk/domain/models/models.dart';
 import 'package:dak_louk/domain/services/user/live_stream_service.dart';
 import 'package:dak_louk/domain/services/user/merchant_service.dart';
-import 'package:dak_louk/ui/screens/user/fullscreen_video_screen.dart';
+import 'package:dak_louk/ui/screens/fullscreen_video_screen.dart';
 import 'package:flutter/material.dart';
 
 class MerchantLiveStreams extends StatelessWidget {
